@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vior3766.github.io/sitemap.xml
